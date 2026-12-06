@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ANTZ - Built Different</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#fff;color:#000}
+.top{background:#000;color:#fff;text-align:center;padding:10px;font-size:12px;letter-spacing:1px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:15px 20px;position:sticky;top:0;background:#fff;z-index:10;border-bottom:1px solid #eee}
+.logo{font-size:28px;font-weight:900;letter-spacing:3px}
+.logo span{color:#FFD700}
+nav a{text-decoration:none;color:#000;font-weight:700;font-size:13px;margin-left:15px}
+.hero{position:relative;background:#000;color:#fff;text-align:center;padding:20px}
+.hero img{width:100%;max-width:600px;border-radius:15px}
+.hero h1{font-size:48px;font-weight:900;margin:15px 0 5px;line-height:1}
+.hero p{color:#FFD700;font-weight:700;margin-bottom:15px}
+.btn{background:#FFD700;color:#000;padding:14px 28px;border:none;border-radius:30px;font-weight:900;font-size:16px}
+.shop{padding:20px}
+.shop h2{font-size:26px;margin-bottom:5px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:15px}
+.card{border:1px solid #eee;border-radius:15px;overflow:hidden;background:#fff}
+.card img{width:100%;height:220px;object-fit:cover}
+.card-info{padding:10px}
+.card-info h3{font-size:14px}
+.price{font-weight:900;margin:5px 0}
+.dots span{display:inline-block;width:18px;height:18px;border-radius:50%;border:1px solid #ccc;margin-right:5px}
+.order{width:100%;background:#000;color:#fff;padding:10px;border:none;border-radius:20px;font-weight:800;margin-top:8px}
+</style>
+</head>
+<body>
+<div class="top">FREE DELIVERY IN DURBAN | ANTZ EST. 2026</div>
+<nav><div class="logo">A.N.<span>T.Z</span></div><div><a href="#shop">SHOP</a><a href="#about">ABOUT</a></div></nav>
+<div class="hero">
+<img src="img8.jpg" alt="ANTZ Built Different">
+<h1>BUILT<br>DIFFERENT</h1>
+<p>WEAR THE MOVEMENT • A.N.T.Z</p>
+<a href="#shop"><button class="btn">SHOP THE DROP ↓</button></a>
+</div>
+
+<div class="shop" id="shop">
+<h2>SHOP ALL TEES</h2>
+<p>9 Styles • S - XXL • Black / White / Blue</p>
+<div class="grid">
+
+<!-- SHIRT 1 -->
+<div class="card">
+<img src="img1.jpg">
+<div class="card-info">
+<h3>1. Cookie Antz Tee - Black</h3>
+<div class="price">R299</div>
+<div class="dots"><span style="background:#000"></span><span style="background:#fff"></span><span style="background:navy"></span></div>
+<select id="size1"><option>S</option><option>M</option><option>L</option><option>XL</option><option>XXL</option></select>
+<button class="order" onclick="order('Cookie Antz Tee','size1')">ORDER ON WHATSAPP</button>
+</div></div>
+
+<!-- SHIRT 2 -->
+<div class="card">
+<img src="img2.jpg">
+<div class="card-info">
+<h3>2. Just A Girl Who Loves Antz - White</h3>
+<div class="price">R299</div>
+<div class="dots"><span style="background:#fff"></span><span style="background:#000"></span></div>
+<select id="size2"><option>S</option><option>M</option><option>L</option><option>XL</option><option>XXL</option></select>
+<button class="order" onclick="order('Just A Girl Who Loves Antz','size2')">ORDER ON WHATSAPP</button>
+</div></div>
+
+<!-- SHIRT 3 -->
+<div class="card">
+<img src="img3.jpg">
+<div class="card-info">
+<h3>3. Karate Kick Tee - Black</h3>
+<div class="price">R299</div>
+<div class="dots"><span style="background:#000"></span><span style="background:#fff"></span></div>
+<select id="size3"><option>S</option><option>M</option><option>L</option><option>XL</option><option>XXL</option></select>
+<button class="order" onclick="order('Karate Kick Tee','size3')">ORDER ON WHATSAPP</button>
+</div></div>
+
+<!-- SHIRT 4 -->
+<div class="card">
+<img src="img4.jpg">
+<div class="card-info">
+<h3>4. Sunset Antz Tee - Navy Blue</h3>
+<div class="price">R299</div>
+<div class="dots"><span style="background:navy"></span><span style="background:#000"></span><span style="background:#fff"></span></div>
+<select id="size4"><option>S</option><option>M</option><option>L</option><option>XL</option><option>XXL</option></select>
+<button class="order" onclick="order('Sunset Antz Tee','size4')">ORDER ON WHATSAPP</button>
+</div></div>
+<!-- SHIRT 5 -->
+<div class="card">
+<img src="img5.jpg">
+<div class="card-info">
+<h3>5. Discipline Tee - Black</h3>
+<div class="price">R299</div>
+<div class="dots"><span style="background:#000"></span><span style="background:#fff"></span></div>
+<select id="size5"><option>S</option><option>M</option><option>L</option><option>XL</option><option>XXL</option></select>
+<button class="order" onclick="order('Discipline Tee','size5')">ORDER ON WHATSAPP</button>
+</div></div>
+
+<!-- SHIRT 6 -->
+<div class="card">
+<img src="img6.jpg">
+<div class="card-info">
+<h3>6. Energetic Tee - Black</h3>
+<div class="price">R299</div>
+<div class="dots"><span style="background:#000"></span><span style="background:#fff"></span></div>
+<select id="size6"><option>S</option><option>M</option><option>L</option><option>XL</option><option>XXL</option></select>
+<button class="order" onclick="order('Energetic Tee','size6')">ORDER ON WHATSAPP</button>
+</div></div>
+
+<!-- SHIRT 7 -->
+<div class="card">
+<img src="img7.jpg">
+<div class="card-info">
+<h3>7. Big Antz Back Tee - Black</h3>
+<div class="price">R299</div>
+<div class="dots"><span style="background:#000"></span><span style="background:#fff"></span></div>
+<select id="size7"><option>S</option><option>M</option><option>L</option><option>XL</option><option>XXL</option></select>
+<button class="order" onclick="order('Big Antz Back Tee','size7')">ORDER ON WHATSAPP</button>
+</div></div>
+
+<!-- SHIRT 8 -->
+<div class="card">
+<img src="img9.jpg">
+<div class="card-info">
+<h3>8. Karate Kick Tee - White Gi</h3>
+<div class="price">R299</div>
+<div class="dots"><span style="background:#000"></span><span style="background:#fff"></span></div>
+<select id="size8"><option>S</option><option>M</option><option>L</option><option>XL</option><option>XXL</option></select>
+<button class="order" onclick="order('Karate Kick White Gi','size8')">ORDER ON WHATSAPP</button>
+</div></div>
+
+<!-- SHIRT 9 -->
+<div class="card">
+<img src="img2.jpg">
+<div class="card-info">
+<h3>9. Just A Girl Who Loves Antz - Black</h3>
+<div class="price">R299</div>
+<div class="dots"><span style="background:#000"></span><span style="background:#fff"></span></div>
+<select id="size9"><option>S</option><option>M</option><option>L</option><option>XL</option><option>XXL</option></select>
+<button class="order" onclick="order('Just A Girl Loves Antz Black','size9')">ORDER ON WHATSAPP</button>
+</div></div>
+
+</div></div>
+
+<div id="about" style="background:#000;color:#fff;padding:30px 20px;text-align:center">
+<h2 style="font-size:28px">A.N.T.Z</h2>
+<p style="color:#FFD700;font-weight:700;margin:10px 0">BUILT DIFFERENT. WEAR THE MOVEMENT.</p>
+<p style="font-size:14px;line-height:1.6">ANTZ is streetwear from Durban. Small ants. Big energy. 9 original designs made for the streets, for the culture, for you.</p>
+<p style="margin-top:15px;font-size:13px">✔ Premium Tees ✔ S - XXL ✔ Delivery in Durban</p>
+</div>
+<div style="padding:25px 20px;text-align:center">
+<h2>HOW TO ORDER</h2>
+<p style="margin:10px 0;font-size:14px">1. Pick your tee & size<br>2. Click ORDER ON WHATSAPP<br>3. We confirm on WhatsApp</p>
+<a href="https://wa.me/27695381097?text=Hi%20ANTZ!%20I%20want%20to%20order"><button class="btn" style="background:#000;color:#fff">CHAT ON WHATSAPP</button></a>
+<p style="margin-top:15px;font-size:13px;color:#666">WhatsApp: 069 538 1097<br>Based in Durban, KZN</p>
+</div>
+
+<footer style="background:#000;color:#fff;text-align:center;padding:20px;font-size:12px">
+<b>A.N.T.Z - BUILT DIFFERENT</b><br>© 2026 ANTZ. All Rights Reserved.
+</footer>
+
+<script>
+function order(name, sizeId){
+var size = document.getElementById(sizeId).value;
+var msg = "Hi ANTZ! I want to order: " + name + " - Size: " + size + " - Price: R299";
+var url = "https://wa.me/27695381097?text=" + encodeURIComponent(msg);
+window.open(url, "_blank");
+}
+</script>
+</body>
+</html>
